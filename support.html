@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Push Pill Tracker — Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+  :root{--ground:#FBFBF8;--surface:#FFF;--ink:#16241C;--ink-soft:#3C4A42;--muted:#5F6E65;
+        --rule:#E1E6DF;--accent:#17843F;--accent-soft:#E6F2EA;}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+    --ground:#0E1311;--surface:#151B17;--ink:#E9EEEA;--ink-soft:#C3CDC6;--muted:#94A29A;
+    --rule:#26302A;--accent:#58BE7C;--accent-soft:#16241C;}}
+  :root[data-theme="dark"]{--ground:#0E1311;--surface:#151B17;--ink:#E9EEEA;--ink-soft:#C3CDC6;
+    --muted:#94A29A;--rule:#26302A;--accent:#58BE7C;--accent-soft:#16241C;}
+  *{box-sizing:border-box} body{margin:0;background:var(--ground);color:var(--ink);
+    font-family:"Public Sans",ui-sans-serif,system-ui,sans-serif;font-size:17px;line-height:1.65;
+    -webkit-font-smoothing:antialiased}
+  .page{max-width:44rem;margin:0 auto;padding:clamp(2rem,6vw,4.5rem) clamp(1.15rem,5vw,2rem) 4rem;
+    display:flex;flex-direction:column;gap:2.4rem}
+  .brand{display:flex;align-items:center;gap:.8rem;padding-bottom:2rem;border-bottom:1px solid var(--rule)}
+  .brand-name{font-weight:600;font-size:.95rem}
+  .brand-meta{font-size:.78rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;font-weight:500}
+  h1{font-family:"Newsreader",ui-serif,Georgia,serif;font-weight:500;font-size:clamp(2rem,6vw,2.7rem);
+    line-height:1.12;margin:0;letter-spacing:-.012em;text-wrap:balance}
+  h2{font-family:"Newsreader",ui-serif,Georgia,serif;font-weight:600;font-size:1.3rem;margin:0;text-wrap:balance}
+  section{display:flex;flex-direction:column;gap:.7rem}
+  main{display:flex;flex-direction:column;gap:2.2rem}
+  p{margin:0;color:var(--ink-soft)}
+  a{color:var(--accent);text-underline-offset:3px}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+  ul{margin:.2rem 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.55rem}
+  li{position:relative;padding-left:1.4rem;color:var(--ink-soft)}
+  li::before{content:"";position:absolute;left:.25rem;top:.68em;width:5px;height:5px;
+    border-radius:50%;background:var(--accent)}
+  .contact{background:var(--accent-soft);border:1px solid var(--rule);border-radius:14px;
+    padding:1.4rem 1.6rem;display:flex;flex-direction:column;gap:.5rem}
+  .contact .label{font-size:.78rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+  .contact .addr{font-family:"Newsreader",ui-serif,Georgia,serif;font-size:1.3rem}
+  footer{border-top:1px solid var(--rule);padding-top:1.6rem;font-size:.88rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="brand">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+      <rect width="34" height="34" rx="8" fill="var(--accent)"></rect>
+      <g transform="rotate(45 17 17)">
+        <rect x="7" y="13" width="20" height="8" rx="4" fill="#FFFFFF"></rect>
+        <path d="M17 13h6a4 4 0 0 1 4 4 4 4 0 0 1-4 4h-6z" fill="#FFFFFF" opacity=".72"></path>
+        <rect x="16.4" y="13" width="1.2" height="8" fill="var(--accent)"></rect>
+      </g>
+    </svg>
+    <div>
+      <div class="brand-name">One Push Pill Tracker</div>
+      <div class="brand-meta">iPhone&nbsp;app</div>
+    </div>
+  </div>
+
+  <h1>Support</h1>
+
+  <div class="contact">
+    <div class="label">Get in touch</div>
+    <div class="addr"><a href="mailto:tunetyme89@gmail.com">tunetyme89@gmail.com</a></div>
+    <p>Questions, bugs, or requests. Please say which iPhone and iOS version you are on.</p>
+  </div>
+
+  <main>
+    <section>
+      <h2>How the app works</h2>
+      <p>Each pill you take is a large button on one screen. Red means you have not taken it today, amber means you are partway through the day's doses, and green means the day is done. Tapping a button records the exact time, so the button reads back when you last took it.</p>
+    </section>
+
+    <section>
+      <h2>Common questions</h2>
+      <ul>
+        <li><strong>I tapped by mistake.</strong> Press and hold the pill button, then choose "Undo last dose today."</li>
+        <li><strong>Nothing imported from Apple Health.</strong> Open Health &rarr; Browse &rarr; Medications and confirm your prescriptions are listed there. The app can only read what Health already holds.</li>
+        <li><strong>How do I change a pill or its schedule?</strong> Tap the sliders button in the top right, then the pill you want to edit.</li>
+        <li><strong>Where is my history?</strong> Tap the calendar button in the top left. The share button there exports everything as a CSV spreadsheet.</li>
+        <li><strong>Tracking how many pills I have left.</strong> Tap "Supply" underneath your pills. It is optional, and off until you turn it on.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>Everything stays on your iPhone. There is no account and no server. See the <a href="./">privacy policy</a> for the details.</p>
+    </section>
+
+    <section>
+      <h2>Not medical advice</h2>
+      <p>One Push Pill Tracker records what you tell it. It is not a medical device, does not provide medical advice, and is not a substitute for guidance from your doctor or pharmacist.</p>
+    </section>
+  </main>
+
+  <footer>One Push Pill Tracker &middot; Support</footer>
+</div>
+</body>
+</html>

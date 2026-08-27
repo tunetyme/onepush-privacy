@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Push Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap">
+
+<style>
+  :root {
+    --ground:      #FBFBF8;
+    --surface:     #FFFFFF;
+    --surface-alt: #F2F5F1;
+    --ink:         #16241C;
+    --ink-soft:    #3C4A42;
+    --muted:       #5F6E65;
+    --rule:        #E1E6DF;
+    --accent:      #17843F;
+    --accent-soft: #E6F2EA;
+    --shadow:      0 1px 2px rgba(22, 36, 28, .05), 0 8px 24px rgba(22, 36, 28, .04);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:      #0E1311;
+      --surface:     #151B17;
+      --surface-alt: #1A221D;
+      --ink:         #E9EEEA;
+      --ink-soft:    #C3CDC6;
+      --muted:       #94A29A;
+      --rule:        #26302A;
+      --accent:      #58BE7C;
+      --accent-soft: #16241C;
+      --shadow:      0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .25);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ground:      #0E1311;
+    --surface:     #151B17;
+    --surface-alt: #1A221D;
+    --ink:         #E9EEEA;
+    --ink-soft:    #C3CDC6;
+    --muted:       #94A29A;
+    --rule:        #26302A;
+    --accent:      #58BE7C;
+    --accent-soft: #16241C;
+    --shadow:      0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .25);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font-family: "Public Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: clamp(2rem, 6vw, 4.5rem) clamp(1.15rem, 5vw, 2rem) 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  /* ---- masthead ---- */
+
+  .masthead {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+  }
+
+  .brand svg { display: block; flex: none; }
+
+  .brand-name {
+    font-weight: 600;
+    font-size: .95rem;
+    letter-spacing: .01em;
+  }
+
+  .brand-meta {
+    font-size: .78rem;
+    color: var(--muted);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  h1 {
+    font-family: "Newsreader", ui-serif, Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(2.1rem, 6vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -.012em;
+    text-wrap: balance;
+    margin: 0;
+  }
+
+  .updated {
+    font-size: .85rem;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---- the summary card ---- */
+
+  .summary {
+    background: var(--accent-soft);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 1.5rem 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: .7rem;
+    box-shadow: var(--shadow);
+  }
+
+  .summary h2 {
+    margin: 0;
+    font-family: "Public Sans", sans-serif;
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .summary p {
+    margin: 0;
+    font-family: "Newsreader", ui-serif, Georgia, serif;
+    font-size: 1.22rem;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+
+  /* ---- body sections ---- */
+
+  main {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+  }
+
+  h2 {
+    font-family: "Newsreader", ui-serif, Georgia, serif;
+    font-weight: 600;
+    font-size: 1.35rem;
+    line-height: 1.25;
+    letter-spacing: -.006em;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  p { margin: 0; color: var(--ink-soft); }
+
+  a {
+    color: var(--accent);
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+
+  ul {
+    margin: .2rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: .55rem;
+  }
+
+  li {
+    position: relative;
+    padding-left: 1.4rem;
+    color: var(--ink-soft);
+  }
+
+  li::before {
+    content: "";
+    position: absolute;
+    left: .25rem;
+    top: .68em;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  /* the "does not do" list reads as a ledger of absences */
+  .absences li::before {
+    width: 9px;
+    height: 1.5px;
+    border-radius: 0;
+    top: .78em;
+    left: .18rem;
+    background: var(--muted);
+  }
+
+  .callout {
+    border-left: 2px solid var(--accent);
+    padding: .15rem 0 .15rem 1.1rem;
+    color: var(--ink-soft);
+  }
+
+  footer {
+    border-top: 1px solid var(--rule);
+    padding-top: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+    font-size: .88rem;
+    color: var(--muted);
+  }
+</style>
+
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <rect width="34" height="34" rx="8" fill="var(--accent)"></rect>
+        <g transform="rotate(45 17 17)">
+          <rect x="7" y="13" width="20" height="8" rx="4" fill="#FFFFFF"></rect>
+          <path d="M17 13h6a4 4 0 0 1 4 4 4 4 0 0 1-4 4h-6z" fill="#FFFFFF" opacity=".72"></path>
+          <rect x="16.4" y="13" width="1.2" height="8" fill="var(--accent)"></rect>
+        </g>
+      </svg>
+      <div>
+        <div class="brand-name">One Push Pill Tracker</div>
+        <div class="brand-meta">iPhone&nbsp;app</div>
+      </div>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated 27 August 2026</div>
+  </header>
+
+  <div class="summary">
+    <h2>The short version</h2>
+    <p>One Push Pill Tracker does not collect your data. Everything the app records stays on your iPhone. There is no account, no server, and no analytics.</p>
+  </div>
+
+  <main>
+
+    <section>
+      <h2>What the app stores, and where</h2>
+      <p>The app stores the pills you enter, the times you tap them, and&nbsp;&mdash; if you choose to use it &mdash; how many pills you have left. All of this is saved locally on your device and nowhere else. The developer cannot see it.</p>
+    </section>
+
+    <section>
+      <h2>Apple Health</h2>
+      <p>If you choose to import from Apple Health, the app asks your permission and then reads your medication list, which may include prescriptions shared with Health by your healthcare provider. This is used only to show you a list to pick from, so you do not have to type drug names by hand.</p>
+      <ul>
+        <li>The app only reads from Health. It never writes to Health.</li>
+        <li>Health data is never transmitted off your device.</li>
+        <li>Health data is never used for advertising or marketing, and is never sold or shared with anyone.</li>
+        <li>You can revoke access at any time in Settings &rarr; Privacy &amp; Security &rarr; Health.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Exporting your history</h2>
+      <p>The app can export your dose history as a CSV file. That export happens only when you tap the share button, and the file goes wherever you choose to send it. Nothing is exported automatically.</p>
+    </section>
+
+    <section>
+      <h2>What the app does not do</h2>
+      <ul class="absences">
+        <li>No user accounts or sign-in</li>
+        <li>No advertising, ad networks, or ad identifiers</li>
+        <li>No analytics, crash reporting, or usage tracking</li>
+        <li>No third-party SDKs</li>
+        <li>No data sold or shared with anyone</li>
+        <li>No data leaves your device unless you explicitly export it</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>The app is not directed at children and collects no personal information from anyone, including children.</p>
+    </section>
+
+    <section>
+      <h2>Deleting your data</h2>
+      <p>Deleting the app from your iPhone deletes everything it stored.</p>
+    </section>
+
+    <section>
+      <h2>Not medical advice</h2>
+      <p class="callout">One Push Pill Tracker records what you tell it. It is not a medical device, does not provide medical advice, and is not a substitute for guidance from your doctor or pharmacist.</p>
+    </section>
+
+    <section>
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes, the updated version will be posted at this address with a new date at the top.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>Questions about this policy: <a href="mailto:tunetyme89@gmail.com">tunetyme89@gmail.com</a></div>
+    <div>One Push Pill Tracker &middot; Privacy Policy</div>
+  </footer>
+
+</div>
+
+</body>
+</html>
